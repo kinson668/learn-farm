@@ -1625,5 +1625,15 @@ renderAll();
    9. 成就条件：修改 ACHIEVEMENTS 数组
 */
 </script>
+<script>
+// 注册 Service Worker 实现离线缓存（V5）
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('./sw.js').then(function(reg) {
+    console.log('SW registered:', reg.scope);
+  }).catch(function(err) {
+    console.log('SW failed:', err);
+  });
+}
+</script>
 </body>
 </html>
