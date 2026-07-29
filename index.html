@@ -1,0 +1,1629 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#b3e5fc">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2IzZTVmYyIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNjOGU2YzkiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMTEwIiBmaWxsPSJ1cmwoI2JnKSIvPgogIDxjaXJjbGUgY3g9IjExMCIgY3k9IjEwMCIgcj0iNDUiIGZpbGw9IiNmZmY5YzQiLz4KICA8Y2lyY2xlIGN4PSIxMTAiIGN5PSIxMDAiIHI9IjM1IiBmaWxsPSIjZmZjYzgwIi8+CiAgPHJlY3QgeD0iMjQxIiB5PSIyMDAiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxOTAiIHJ4PSIxNSIgZmlsbD0iIzY2YmI2YSIvPgogIDxlbGxpcHNlIGN4PSIxOTAiIGN5PSIzMDAiIHJ4PSI1MCIgcnk9IjIyIiBmaWxsPSIjODFjNzg0IiB0cmFuc2Zvcm09InJvdGF0ZSgtMzUgMTkwIDMwMCkiLz4KICA8ZWxsaXBzZSBjeD0iMzIyIiBjeT0iMzMwIiByeD0iNTAiIHJ5PSIyMiIgZmlsbD0iI2E1ZDZhNyIgdHJhbnNmb3JtPSJyb3RhdGUoMzUgMzIyIDMzMCkiLz4KICA8Y2lyY2xlIGN4PSIyNTYiIGN5PSIxOTAiIHI9IjM4IiBmaWxsPSIjZmZmOWM0Ii8+CiAgPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTcwIiByPSI0MiIgZmlsbD0iI2Y4YmJkMCIvPgogIDxjaXJjbGUgY3g9IjI1NiIgY3k9IjEyNiIgcj0iNDIiIGZpbGw9IiNmNDhmYjEiLz4KICA8Y2lyY2xlIGN4PSIzMTIiIGN5PSIxNzAiIHI9IjQyIiBmaWxsPSIjZjhiYmQwIi8+CiAgPGNpcmNsZSBjeD0iMjAwIiBjeT0iMjMwIiByPSI0MiIgZmlsbD0iI2Y0OGZiMSIvPgogIDxjaXJjbGUgY3g9IjMxMiIgY3k9IjIzMCIgcj0iNDIiIGZpbGw9IiNmNDhmYjEiLz4KICA8Y2lyY2xlIGN4PSIyNTYiIGN5PSIxOTAiIHI9IjMyIiBmaWxsPSIjZmZmOWM0Ii8+CiAgPGNpcmNsZSBjeD0iMjQ2IiBjeT0iMTgyIiByPSI2IiBmaWxsPSIjNWQ0MDM3Ii8+CiAgPGNpcmNsZSBjeD0iMjY2IiBjeT0iMTgyIiByPSI2IiBmaWxsPSIjNWQ0MDM3Ii8+CiAgPHBhdGggZD0iTTI0MyAxOTggUTI1NiAyMTAgMjY5IDE5OCIgc3Ryb2tlPSIjNWQ0MDM3IiBzdHJva2Utd2lkdGg9IjUiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDx0ZXh0IHg9IjI1NiIgeT0iNDIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjI0IiBmaWxsPSIjNWQ0MDM3IiBmb250LXdlaWdodD0iNzAwIj7lrabkuaDlhpzluIg8L3RleHQ+Cjwvc3ZnPg==">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2IzZTVmYyIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNjOGU2YzkiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMTEwIiBmaWxsPSJ1cmwoI2JnKSIvPgogIDxjaXJjbGUgY3g9IjExMCIgY3k9IjEwMCIgcj0iNDUiIGZpbGw9IiNmZmY5YzQiLz4KICA8Y2lyY2xlIGN4PSIxMTAiIGN5PSIxMDAiIHI9IjM1IiBmaWxsPSIjZmZjYzgwIi8+CiAgPHJlY3QgeD0iMjQxIiB5PSIyMDAiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxOTAiIHJ4PSIxNSIgZmlsbD0iIzY2YmI2YSIvPgogIDxlbGxpcHNlIGN4PSIxOTAiIGN5PSIzMDAiIHJ4PSI1MCIgcnk9IjIyIiBmaWxsPSIjODFjNzg0IiB0cmFuc2Zvcm09InJvdGF0ZSgtMzUgMTkwIDMwMCkiLz4KICA8ZWxsaXBzZSBjeD0iMzIyIiBjeT0iMzMwIiByeD0iNTAiIHJ5PSIyMiIgZmlsbD0iI2E1ZDZhNyIgdHJhbnNmb3JtPSJyb3RhdGUoMzUgMzIyIDMzMCkiLz4KICA8Y2lyY2xlIGN4PSIyNTYiIGN5PSIxOTAiIHI9IjM4IiBmaWxsPSIjZmZmOWM0Ii8+CiAgPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTcwIiByPSI0MiIgZmlsbD0iI2Y4YmJkMCIvPgogIDxjaXJjbGUgY3g9IjI1NiIgY3k9IjEyNiIgcj0iNDIiIGZpbGw9IiNmNDhmYjEiLz4KICA8Y2lyY2xlIGN4PSIzMTIiIGN5PSIxNzAiIHI9IjQyIiBmaWxsPSIjZjhiYmQwIi8+CiAgPGNpcmNsZSBjeD0iMjAwIiBjeT0iMjMwIiByPSI0MiIgZmlsbD0iI2Y0OGZiMSIvPgogIDxjaXJjbGUgY3g9IjMxMiIgY3k9IjIzMCIgcj0iNDIiIGZpbGw9IiNmNDhmYjEiLz4KICA8Y2lyY2xlIGN4PSIyNTYiIGN5PSIxOTAiIHI9IjMyIiBmaWxsPSIjZmZmOWM0Ii8+CiAgPGNpcmNsZSBjeD0iMjQ2IiBjeT0iMTgyIiByPSI2IiBmaWxsPSIjNWQ0MDM3Ii8+CiAgPGNpcmNsZSBjeD0iMjY2IiBjeT0iMTgyIiByPSI2IiBmaWxsPSIjNWQ0MDM3Ii8+CiAgPHBhdGggZD0iTTI0MyAxOTggUTI1NiAyMTAgMjY5IDE5OCIgc3Ryb2tlPSIjNWQ0MDM3IiBzdHJva2Utd2lkdGg9IjUiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDx0ZXh0IHg9IjI1NiIgeT0iNDIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjI0IiBmaWxsPSIjNWQ0MDM3IiBmb250LXdlaWdodD0iNzAwIj7lrabkuaDlhpzluIg8L3RleHQ+Cjwvc3ZnPg==">
+<link rel="manifest" href="./manifest.json">
+<title>小朋友学习农场工作台</title>
+<style>
+/* ============================================================
+   小朋友学习农场工作台 V4 · 样式
+   配色：马卡龙（浅蓝+嫩绿+米白+嫩粉），适配9岁女孩审美
+   V4：识字组词小游戏 · 农场动画特效增强
+   ============================================================ */
+:root{
+  --blue:#b3e5fc; --blue-d:#81d4fa;
+  --green:#c8e6c9; --green-d:#a5d6a7;
+  --cream:#fffaf0; --pink:#f8bbd0; --pink-d:#f48fb1;
+  --yellow:#fff9c4; --orange:#ffcc80;
+  --purple:#ce93d8;
+  --text:#5d4037; --text-l:#8d6e63; --text-d:#3e2723;
+  --bg:#fffaf0; --card:#ffffff;
+  --shadow:0 4px 14px rgba(141,110,99,.12);
+  --shadow-l:0 2px 8px rgba(141,110,99,.08);
+  --radius:16px; --radius-s:10px;
+  --tab-h:62px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+html,body{height:100%;}
+body{
+  font-family:-apple-system,"PingFang SC","Hiragino Sans GB",sans-serif;
+  background:var(--bg); color:var(--text); font-size:16px;
+  padding-bottom:calc(var(--tab-h) + env(safe-area-inset-bottom));
+  overflow-x:hidden;
+}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+input,textarea{font-family:inherit;}
+
+/* 顶部条 */
+.topbar{
+  position:sticky; top:0; z-index:50;
+  background:linear-gradient(135deg,var(--blue),var(--green));
+  padding:14px 16px; padding-top:calc(14px + env(safe-area-inset-top));
+  display:flex; align-items:center; gap:12px;
+  box-shadow:0 2px 10px rgba(141,110,99,.1);
+}
+.avatar{
+  width:42px;height:42px;border-radius:50%;
+  background:#fff; display:flex;align-items:center;justify-content:center;
+  font-size:24px; box-shadow:var(--shadow-l); flex-shrink:0;
+}
+.topbar .title{flex:1;color:#fff;}
+.topbar .title .hi{font-size:13px;opacity:.9;}
+.topbar .title .date{font-size:18px;font-weight:700;text-shadow:0 1px 2px rgba(0,0,0,.1);}
+.topbar .res{display:flex;gap:6px;flex-shrink:0;}
+.res-pill{
+  background:rgba(255,255,255,.85); border-radius:20px;
+  padding:5px 10px; font-size:13px; font-weight:700;
+  display:flex;align-items:center;gap:3px; color:var(--text-d);
+}
+
+/* 页面容器 */
+.page{display:none;padding:14px 14px 20px;animation:fade .3s;}
+.page.active{display:block;}
+@keyframes fade{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:none;}}
+
+/* 卡片通用 */
+.card{
+  background:var(--card); border-radius:var(--radius);
+  padding:16px; box-shadow:var(--shadow); margin-bottom:14px;
+}
+.card h3{font-size:17px;color:var(--text-d);margin-bottom:12px;display:flex;align-items:center;gap:6px;}
+.card .sub{font-size:13px;color:var(--text-l);margin-bottom:10px;}
+
+/* 进度环 */
+.ring-wrap{display:flex;align-items:center;gap:16px;}
+.ring{
+  width:72px;height:72px;border-radius:50%;
+  background:conic-gradient(var(--green-d) var(--p,0%),#e0e0e0 0);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  position:relative;
+}
+.ring::before{content:"";width:56px;height:56px;border-radius:50%;background:#fff;position:absolute;}
+.ring span{position:relative;font-size:15px;font-weight:700;color:var(--text-d);}
+.ring-info .big{font-size:22px;font-weight:800;color:var(--text-d);}
+.ring-info .small{font-size:13px;color:var(--text-l);}
+
+/* 作业任务卡 */
+.hw-card{
+  display:flex;align-items:center;gap:12px;
+  background:var(--card);border-radius:var(--radius);
+  padding:14px; margin-bottom:10px; box-shadow:var(--shadow-l);
+  border-left:5px solid var(--c,#ccc); transition:transform .15s;
+}
+.hw-card:active{transform:scale(.98);}
+.hw-icon{font-size:30px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;background:var(--bg);border-radius:12px;flex-shrink:0;}
+.hw-info{flex:1;min-width:0;}
+.hw-info .name{font-size:16px;font-weight:700;color:var(--text-d);}
+.hw-info .meta{font-size:11px;color:var(--text-l);margin-top:2px;}
+.hw-btn{
+  width:48px;height:48px;border-radius:50%;
+  background:#f0f0f0; font-size:24px;
+  display:flex;align-items:center;justify-content:center;
+  border:2px solid #ddd; transition:all .2s; flex-shrink:0;
+}
+.hw-btn.done{background:var(--green-d);border-color:var(--green-d);color:#fff;animation:pop .3s;}
+@keyframes pop{0%{transform:scale(.8);}60%{transform:scale(1.15);}100%{transform:scale(1);}}
+
+/* 农场地块 */
+.farm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px;position:relative;}
+.plot{
+  aspect-ratio:1; border-radius:14px;
+  background:linear-gradient(160deg,#dcedc8,#c5e1a5);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  position:relative; cursor:pointer; box-shadow:var(--shadow-l);
+  border:3px solid transparent; transition:all .3s; overflow:hidden;
+}
+.plot::after{
+  content:"";position:absolute;inset:0;border-radius:14px;
+  background:radial-gradient(circle at 30% 40%,rgba(255,255,255,.3) 0%,transparent 50%);
+  pointer-events:none;
+}
+.plot:active{transform:scale(.95);}
+.plot.has-plant{background:linear-gradient(160deg,#fff3e0,#ffe0b2);}
+.plot.mature{
+  background:linear-gradient(160deg,#fff9c4,#fff59d);
+  border-color:var(--orange);
+  animation:glow 1.5s infinite, floatPlot 3s ease-in-out infinite;
+}
+.plot.rainbow{background:linear-gradient(135deg,#f8bbd0,#ce93d8,#b3e5fc);border-color:var(--purple);}
+@keyframes glow{0%,100%{box-shadow:0 0 12px rgba(255,193,7,.5);}50%{box-shadow:0 0 24px rgba(255,193,7,.9);}}
+@keyframes floatPlot{0%,100%{transform:translateY(0);}50%{transform:translateY(-3px);}}
+.plot .plant{
+  font-size:34px;transition:transform .5s cubic-bezier(.68,-.55,.27,1.55);
+  z-index:1;
+}
+.plot .plant.s1{transform:scale(.4) translateY(8px);}
+.plot .plant.s2{transform:scale(.65) translateY(4px);}
+.plot .plant.s3{transform:scale(.85) translateY(1px);}
+.plot .plant.s4{transform:scale(1) translateY(0); animation:plantBounce 2s infinite;}
+@keyframes plantBounce{0%,100%{transform:scale(1);}30%{transform:scale(1.08);}60%{transform:scale(.98);}}
+.plot .plot-lbl{font-size:10px;color:var(--text-l);margin-top:2px;z-index:1;}
+.plot .bear{
+  position:absolute; top:-10px; right:-6px; font-size:24px;
+  animation:bearWobble .6s infinite; filter:drop-shadow(0 2px 2px rgba(0,0,0,.2));
+  z-index:2;
+}
+@keyframes bearWobble{0%,100%{transform:rotate(-8deg) scale(1);}50%{transform:rotate(8deg) scale(1.1);}}
+.plot .wilt{filter:grayscale(1) opacity(.6);transform:rotate(15deg) scale(.9);}
+
+/* 种植散落粒子 */
+@keyframes seedDrop{0%{transform:translateY(-30px) scale(0);opacity:0;}60%{transform:translateY(3px) scale(1.2);opacity:1;}100%{transform:translateY(0) scale(1);opacity:1;}}
+.plot.planting .plant{animation:seedDrop .5s cubic-bezier(.22,.61,.36,1);}
+@keyframes sparkle{0%{transform:translate(0,0) scale(1);opacity:1;}100%{transform:translate(var(--dx),var(--dy)) scale(0);opacity:0;}}
+.plot-sparkle{
+  position:absolute;font-size:14px;pointer-events:none;z-index:3;
+  animation:sparkle .8s ease-out forwards;
+}
+
+/* 浮动蝴蝶效果 */
+@keyframes butterflyFly{
+  0%{transform:translate(0,0) rotate(0) scaleX(1);opacity:0;}
+  10%{opacity:.7;}
+  90%{opacity:.7;}
+  100%{transform:translate(var(--bx),var(--by)) rotate(var(--br)) scaleX(var(--bs));opacity:0;}
+}
+.farm-butterfly{
+  position:absolute;font-size:18px;pointer-events:none;z-index:4;
+  animation:butterflyFly var(--bdur) ease-in-out forwards;
+}
+
+/* 收获金币特效 */
+@keyframes coinBurst{
+  0%{transform:translate(0,0) scale(1);opacity:1;}
+  100%{transform:translate(var(--cx),var(--cy)) scale(.5);opacity:0;}
+}
+.harvest-coin{
+  position:absolute;font-size:20px;pointer-events:none;z-index:3;
+  animation:coinBurst .6s ease-out forwards;
+}
+
+/* 库存条 */
+.inv-bar{
+  display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:14px;
+  scrollbar-width:none;
+}
+.inv-bar::-webkit-scrollbar{display:none;}
+.inv-item{
+  background:var(--card);border-radius:12px;padding:8px 12px;
+  display:flex;flex-direction:column;align-items:center;min-width:60px;
+  box-shadow:var(--shadow-l);flex-shrink:0;transition:transform .2s;
+}
+.inv-item:hover{transform:translateY(-2px);}
+.inv-item .ic{font-size:22px;}
+.inv-item .nm{font-size:10px;color:var(--text-l);margin-top:2px;}
+.inv-item .vl{font-size:14px;font-weight:700;color:var(--text-d);}
+
+/* 按钮 */
+.btn{
+  background:var(--green-d); color:#fff; border-radius:24px;
+  padding:12px 22px; font-size:15px; font-weight:700;
+  box-shadow:var(--shadow); transition:transform .15s; width:100%;
+}
+.btn:active{transform:scale(.97);}
+.btn.pink{background:var(--pink-d);}
+.btn.blue{background:var(--blue-d);}
+.btn.gray{background:#e0e0e0;color:var(--text);}
+.btn:disabled{opacity:.5;}
+
+/* 底部Tab */
+.tabbar{
+  position:fixed; bottom:0; left:0; right:0; z-index:100;
+  background:rgba(255,255,255,.96); backdrop-filter:blur(10px);
+  display:flex; height:calc(var(--tab-h) + env(safe-area-inset-bottom));
+  padding-bottom:env(safe-area-inset-bottom);
+  box-shadow:0 -2px 12px rgba(141,110,99,.1);
+}
+.tab{
+  flex:1; display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:2px; color:var(--text-l); font-size:10px; transition:color .15s;
+}
+.tab .ic{font-size:22px;transition:transform .2s;}
+.tab.active{color:var(--pink-d);font-weight:700;}
+.tab.active .ic{transform:translateY(-2px) scale(1.1);}
+
+/* 统计 */
+.stat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:14px;}
+.stat-card{background:var(--card);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow-l);text-align:center;}
+.stat-card .v{font-size:24px;font-weight:800;color:var(--text-d);}
+.stat-card .l{font-size:12px;color:var(--text-l);margin-top:2px;}
+.bar-row{margin-bottom:8px;}
+.bar-row .lbl{display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;}
+.bar{height:10px;background:#f0f0f0;border-radius:5px;overflow:hidden;}
+.bar > div{height:100%;border-radius:5px;transition:width .6s;}
+
+/* === V2 原有：挑战页 === */
+.challenge-card{
+  background:var(--card); border-radius:var(--radius); padding:16px;
+  box-shadow:var(--shadow); margin-bottom:14px;
+}
+.challenge-card h3{margin-bottom:10px;}
+.challenge-stat{
+  display:flex; align-items:center; gap:12px; margin-bottom:12px;
+}
+.challenge-stat .big-num{
+  font-size:36px; font-weight:800; color:var(--pink-d); line-height:1;
+}
+.challenge-stat .label{font-size:13px;color:var(--text-l);}
+.milestone-row{
+  display:flex; align-items:center; gap:8px;
+  padding:8px 0; border-bottom:1px solid #f0f0f0;
+}
+.milestone-row:last-child{border-bottom:none;}
+.milestone-row .ms-desc{flex:1;font-size:13px;color:var(--text-d);}
+.milestone-row .ms-prog{font-size:12px;color:var(--text-l);min-width:55px;text-align:right;}
+.milestone-row .ms-btn{width:auto;padding:6px 12px;font-size:12px;border-radius:16px;}
+.friday-hint{
+  background:#fff3e0; padding:8px 12px; border-radius:8px;
+  margin-bottom:10px; font-size:13px; color:#e65100; font-weight:600;
+}
+
+/* === V2 原有：阳光商城 === */
+.sunshop-grid{
+  display:grid; grid-template-columns:repeat(2,1fr); gap:10px;
+}
+.sunshop-item{
+  background:#fff; border-radius:var(--radius-s); padding:12px;
+  text-align:center; box-shadow:var(--shadow-l); position:relative;
+  border:2px solid transparent; transition:all .2s; cursor:pointer;
+}
+.sunshop-item:active{transform:scale(.96);}
+.sunshop-item .ic{font-size:32px;}
+.sunshop-item .nm{font-size:13px;font-weight:600;margin-top:4px;color:var(--text-d);}
+.sunshop-item .cost{font-size:12px;color:#ff9800;margin-top:2px;font-weight:700;}
+.sunshop-item.redeemed{opacity:.45;}
+.sunshop-item .check{position:absolute;top:6px;right:6px;font-size:18px;}
+.sunshop-item .status{font-size:10px;margin-top:3px;}
+
+/* 惊喜道具 */
+.item-grid{
+  display:grid; grid-template-columns:repeat(auto-fill,minmax(100px,1fr)); gap:10px;
+}
+.item-card{
+  background:linear-gradient(135deg,#fff8e1,#fff3e0); border-radius:var(--radius-s);
+  padding:12px 8px; text-align:center; box-shadow:var(--shadow-l);
+  position:relative;
+}
+.item-card .ic{font-size:28px;}
+.item-card .nm{font-size:11px;font-weight:600;margin-top:4px;color:var(--text-d);}
+.item-card .qty{font-size:16px;font-weight:800;color:var(--pink-d);}
+.item-card .desc{font-size:10px;color:var(--text-l);margin-top:2px;line-height:1.3;}
+.item-card button{
+  margin-top:6px; font-size:11px; padding:4px 12px;
+  background:var(--pink-d); color:#fff; border-radius:12px; font-weight:600;
+}
+.item-card button:disabled{background:#e0e0e0;color:#999;}
+
+/* 模态框 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(62,39,35,.5);z-index:200;
+  display:none;align-items:flex-end;justify-content:center;
+}
+.modal-mask.show{display:flex;animation:fade .2s;}
+.modal{
+  background:#fff;width:100%;max-width:480px;border-radius:20px 20px 0 0;
+  padding:20px;max-height:80vh;overflow-y:auto;animation:slideUp .25s;
+}
+@keyframes slideUp{from{transform:translateY(100%);}to{transform:none;}}
+.modal h3{font-size:18px;margin-bottom:14px;color:var(--text-d);text-align:center;}
+.modal .row{margin-bottom:12px;}
+.modal .row label{display:block;font-size:13px;color:var(--text-l);margin-bottom:4px;}
+.modal .row input,.modal .row textarea,.modal .row select{
+  width:100%;border:2px solid #eee;border-radius:10px;padding:10px;font-size:15px;
+}
+.modal .row input:focus,.modal .row textarea:focus{outline:none;border-color:var(--blue-d);}
+.modal .btns{display:flex;gap:10px;margin-top:8px;}
+
+/* 庆祝动画 */
+.celebrate{position:fixed;inset:0;pointer-events:none;z-index:300;display:none;}
+.celebrate.show{display:block;}
+.confetti{position:absolute;font-size:24px;animation:fall 1.8s ease-in forwards;}
+@keyframes fall{0%{transform:translateY(-20px) rotate(0);opacity:1;}100%{transform:translateY(100vh) rotate(360deg);opacity:0;}}
+
+/* 夜晚遮罩 */
+.night-overlay{
+  position:fixed;inset:0;z-index:150;pointer-events:none;display:none;
+  background:linear-gradient(180deg,rgba(33,33,80,.35),rgba(33,33,80,.1));
+}
+.night-overlay.show{display:block;}
+
+/* 弹窗提示 */
+.toast{
+  position:fixed;top:80px;left:50%;transform:translateX(-50%);
+  background:rgba(62,39,35,.92);color:#fff;padding:10px 18px;border-radius:20px;
+  font-size:14px;z-index:250;opacity:0;transition:opacity .25s;pointer-events:none;
+  max-width:90%;text-align:center;
+}
+.toast.show{opacity:1;}
+
+/* 同步/设置区 */
+.sync-box{background:var(--card);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);margin-bottom:14px;}
+.sync-box .code{font-size:24px;font-weight:800;letter-spacing:4px;text-align:center;color:var(--pink-d);background:#fff3e0;padding:12px;border-radius:10px;margin:10px 0;}
+
+.empty{text-align:center;color:var(--text-l);padding:30px 0;font-size:14px;}
+.section-ttl{font-size:15px;font-weight:700;color:var(--text-d);margin:4px 0 10px;display:flex;align-items:center;gap:6px;}
+
+/* 周报 */
+.weekly-report{background:linear-gradient(135deg,#fff9c4,#fff3e0);border-radius:var(--radius);padding:16px;margin-bottom:14px;box-shadow:var(--shadow-l);}
+.weekly-report h4{color:#e65100;margin-bottom:8px;}
+
+/* ============================================================
+   识字组词小游戏 (V4 NEW)
+   ============================================================ */
+.wordgame-card{
+  background:linear-gradient(135deg,#f3e5f5,#e8eaf6); border-radius:var(--radius);
+  padding:16px; box-shadow:var(--shadow); margin-bottom:14px;
+}
+.wordgame-grade-tabs{
+  display:flex;gap:4px;margin-bottom:12px;overflow-x:auto;scrollbar-width:none;
+}
+.wordgame-grade-tabs::-webkit-scrollbar{display:none;}
+.wordgame-gtab{
+  flex-shrink:0;padding:6px 12px;font-size:11px;border-radius:16px;
+  background:#ede7f6;color:var(--text-l);font-weight:600;cursor:pointer;transition:all .15s;
+  border:2px solid transparent;
+}
+.wordgame-gtab.active{background:linear-gradient(135deg,#ce93d8,#ba68c8);color:#fff;border-color:#ab47bc;box-shadow:0 2px 6px rgba(171,71,188,.3);}
+.wordgame-char-display{
+  text-align:center;margin:8px 0 4px;
+}
+.wordgame-char-display .wgc-big{
+  font-size:80px;font-weight:800;line-height:1.1;color:var(--text-d);
+  animation:charBounce .5s cubic-bezier(.68,-.55,.27,1.55);
+}
+.wordgame-char-display .wgc-py{
+  font-size:18px;color:var(--text-l);margin-top:2px;
+}
+.wordgame-char-display .wgc-hint{
+  font-size:12px;color:var(--pink-d);margin-top:4px;font-weight:600;
+}
+@keyframes charBounce{
+  0%{transform:scale(.3) rotate(-5deg);opacity:0;}
+  50%{transform:scale(1.1) rotate(2deg);}
+  100%{transform:scale(1) rotate(0);opacity:1;}
+}
+.wordgame-options{
+  display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px auto 0;max-width:320px;
+}
+.wordgame-opt{
+  background:#fff;border:3px solid #e0e0e0;border-radius:14px;
+  padding:18px 8px;font-size:22px;font-weight:700;
+  cursor:pointer;transition:all .15s;position:relative;overflow:hidden;
+  text-align:center;
+}
+.wordgame-opt::after{
+  content:"";position:absolute;top:50%;left:50%;
+  width:0;height:0;border-radius:50%;background:rgba(0,0,0,.04);
+  transform:translate(-50%,-50%);transition:width .3s,height .3s;
+}
+.wordgame-opt:active::after{width:120px;height:120px;}
+.wordgame-opt:active{transform:scale(.93);}
+.wordgame-opt.correct{
+  background:#e8f5e9;border-color:#66bb6a;color:#2e7d32;
+  animation:correctPop .5s;
+}
+.wordgame-opt.wrong{
+  background:#ffebee;border-color:#ef5350;color:#c62828;
+  animation:shake .4s;
+}
+@keyframes correctPop{
+  0%{transform:scale(1);}30%{transform:scale(1.1);}60%{transform:scale(.96);}100%{transform:scale(1);}
+}
+@keyframes shake{
+  0%,100%{transform:translateX(0);}20%{transform:translateX(-6px);}40%{transform:translateX(6px);}60%{transform:translateX(-4px);}80%{transform:translateX(4px);}
+}
+.wordgame-score-bar{
+  display:flex;justify-content:space-around;align-items:center;
+  margin-bottom:10px;font-size:13px;flex-wrap:wrap;gap:4px;
+}
+.wgs-item{display:flex;align-items:center;gap:3px;}
+.wgs-num{font-weight:800;font-size:18px;}
+.wgs-num.correct-color{color:#2e7d32;}
+.wgs-num.wrong-color{color:#c62828;}
+.wgs-num.streak-color{color:#e65100;}
+.wordgame-progress{
+  height:36px;background:#e0e0e0;border-radius:18px;overflow:hidden;margin-bottom:10px;position:relative;
+}
+.wordgame-progress .wgp-fill{
+  height:100%;background:linear-gradient(90deg,#81d4fa,#ba68c8,#f48fb1);
+  border-radius:18px;transition:width .4s;display:flex;align-items:center;justify-content:flex-end;padding-right:10px;
+}
+.wordgame-progress .wgp-text{font-size:12px;color:#fff;font-weight:700;white-space:nowrap;}
+.wordgame-combo{
+  text-align:center;margin-top:6px;font-size:14px;font-weight:700;min-height:22px;
+}
+.wordgame-combo.fire{color:#e65100;animation:comboFire .3s;}
+.wordgame-combo.gold{color:#ff9800;animation:comboFire .3s;}
+@keyframes comboFire{0%{transform:scale(1.5);opacity:0;}100%{transform:scale(1);opacity:1;}}
+
+@media(max-width:360px){
+  .farm-grid{gap:6px;}.plot .plant{font-size:30px;}
+  .sunshop-grid{grid-template-columns:1fr;}
+  .wordgame-opt{font-size:18px;padding:14px 6px;}
+  .wordgame-char-display .wgc-big{font-size:64px;}
+}
+</style>
+</head>
+<body>
+
+<!-- 顶部条 -->
+<div class="topbar">
+  <div class="avatar" id="avatar">🦊</div>
+  <div class="title">
+    <div class="hi" id="greet">你好，小朋友</div>
+    <div class="date" id="todayDate">—</div>
+  </div>
+  <div class="res">
+    <div class="res-pill">☀️<span id="resSun">0</span></div>
+    <div class="res-pill">🪙<span id="resGold">0</span></div>
+  </div>
+</div>
+
+<!-- ============ 页面1：每日打卡 ============ -->
+<div class="page active" id="page-check">
+  <div class="card">
+    <h3>📅 今日计划</h3>
+    <div class="ring-wrap">
+      <div class="ring" id="planRing"><span>0/7</span></div>
+      <div class="ring-info">
+        <div class="big" id="planBig">加油哦！</div>
+        <div class="small" id="planSmall">完成7项任务可解锁种子</div>
+      </div>
+    </div>
+  </div>
+  <div class="card">
+    <h3>✅ 今日打卡</h3>
+    <div class="sub">完成单项 +1阳光+1种子；七项全完成额外 +3阳光+2种子</div>
+    <div id="hwList"></div>
+  </div>
+  <div class="card">
+    <h3>🔥 连续打卡</h3>
+    <div id="streakInfo" style="font-size:15px;"></div>
+  </div>
+  <div class="card">
+    <h3>🌱 农场状态</h3>
+    <div id="farmStatusMini" style="font-size:14px;line-height:1.8;"></div>
+  </div>
+  <!-- 识字组词小游戏 -->
+  <div class="wordgame-card" id="wordGameCard">
+    <h3 style="cursor:pointer;display:flex;align-items:center;justify-content:space-between;" onclick="toggleWordGame()">
+      <span>📝 识字组词</span>
+      <span style="font-size:13px;color:var(--text-l);font-weight:400;" id="wgCollapseHint">点击展开 ▸</span>
+    </h3>
+    <div id="wgBody" style="display:none;">
+      <div class="sub">选出生字正确的组词，答对得阳光和种子哦！✨</div>
+      <div class="wordgame-grade-tabs" id="wgGradeTabs"></div>
+      <div class="wordgame-score-bar" id="wgScoreBar"></div>
+      <div class="wordgame-progress" id="wgProgress"></div>
+      <div class="wordgame-char-display" id="wgCharDisplay"></div>
+      <div class="wordgame-options" id="wgOptions"></div>
+      <div class="wordgame-combo" id="wgCombo"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 页面2：我的农场 ============ -->
+<div class="page" id="page-farm">
+  <div class="card">
+    <h3>🌱 我的农场</h3>
+    <div class="sub" id="farmHint">完成作业解锁种子，漏做会有小狗熊来捣蛋哦！</div>
+    <div class="inv-bar" id="invBar"></div>
+    <div class="farm-grid" id="farmGrid"></div>
+  </div>
+  <div class="card">
+    <h3>🏅 学习成就</h3>
+    <div class="sub">坚持打卡，解锁成就领阳光</div>
+    <div id="shopList"></div>
+  </div>
+  <div class="card">
+    <h3>☀️ 阳光商城</h3>
+    <div class="sub">用多余阳光兑换真实奖励（找家长兑现）</div>
+    <div id="sunShopList" class="sunshop-grid"></div>
+  </div>
+  <div class="card">
+    <h3>🧰 农场道具</h3>
+    <button class="btn blue" onclick="usePesticide()" style="margin-bottom:8px;">🧴 使用杀虫剂（清除小狗熊）</button>
+    <button class="btn" onclick="useShield()" style="margin-bottom:8px;">🛡️ 使用护盾</button>
+    <button class="btn pink" onclick="openSyncModal()">📱 分享给家长查看</button>
+  </div>
+</div>
+
+<!-- ============ 页面3：特殊挑战 ============ -->
+<div class="page" id="page-challenge">
+  <div id="challengeContent"></div>
+</div>
+
+<!-- ============ 页面4：学习统计 ============ -->
+<div class="page" id="page-stat">
+  <div class="stat-grid">
+    <div class="stat-card"><div class="v" id="stToday">0%</div><div class="l">今日打卡率</div></div>
+    <div class="stat-card"><div class="v" id="stWeek">0%</div><div class="l">本周打卡率</div></div>
+    <div class="stat-card"><div class="v" id="stStreak">0</div><div class="l">连续天数</div></div>
+    <div class="stat-card"><div class="v" id="stWord">0</div><div class="l">组词正确数</div></div>
+    <div class="stat-card"><div class="v" id="stGold">0</div><div class="l">累计金币</div></div>
+    <div class="stat-card"><div class="v" id="stSun">0</div><div class="l">累计阳光</div></div>
+  </div>
+  <div class="card">
+    <h3>📊 各项完成率（本周）</h3>
+    <div id="subjBars"></div>
+  </div>
+  <div class="card">
+    <h3>📅 最近7天打卡</h3>
+    <div id="weekGrid" style="display:flex;gap:6px;justify-content:space-between;"></div>
+  </div>
+  <div class="weekly-report" id="weeklyReport" style="display:none;">
+    <h4>📋 本周周报</h4>
+    <div id="weeklyContent" style="font-size:14px;line-height:1.7;"></div>
+  </div>
+</div>
+
+<!-- 底部Tab -->
+<div class="tabbar">
+  <div class="tab active" onclick="switchTab('check',event)"><div class="ic">📅</div>每日打卡</div>
+  <div class="tab" onclick="switchTab('farm',event)"><div class="ic">🌱</div>我的农场</div>
+  <div class="tab" onclick="switchTab('challenge',event)"><div class="ic">🏆</div>特殊挑战</div>
+  <div class="tab" onclick="switchTab('stat',event)"><div class="ic">📊</div>学习统计</div>
+</div>
+
+<!-- 模态框：种植选择 -->
+<div class="modal-mask" id="plantModal">
+  <div class="modal">
+    <h3>🌱 选择种子种植</h3>
+    <div id="seedOptions"></div>
+    <div class="btns"><button class="btn gray" onclick="closeModal('plantModal')">取消</button></div>
+  </div>
+</div>
+
+<!-- 模态框：同步码 -->
+<div class="modal-mask" id="syncModal">
+  <div class="modal">
+    <h3>📱 分享给家长查看</h3>
+    <p style="font-size:13px;color:var(--text-l);margin-bottom:10px;">把下面的家庭码告诉家长，家长在本机输入即可查看你的进度（只读）。</p>
+    <div class="code" id="syncCodeShow">—</div>
+    <button class="btn" onclick="copySyncCode()" style="margin-bottom:10px;">📋 复制家庭码</button>
+    <div style="border-top:1px solid #eee;padding-top:12px;margin-top:6px;">
+      <p style="font-size:13px;color:var(--text-l);margin-bottom:8px;">家长端：输入家庭码查看</p>
+      <input id="importCodeInput" placeholder="输入6位家庭码" style="border:2px solid #eee;border-radius:10px;padding:10px;font-size:18px;letter-spacing:4px;text-align:center;margin-bottom:8px;width:100%;">
+      <button class="btn pink" onclick="importSyncCode()">家长查看</button>
+    </div>
+    <div class="btns" style="margin-top:14px;"><button class="btn gray" onclick="closeModal('syncModal')">关闭</button></div>
+  </div>
+</div>
+
+<!-- 夜晚遮罩、庆祝动画、提示 -->
+<div class="night-overlay" id="nightOverlay"></div>
+<div class="celebrate" id="celebrate"></div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ============================================================
+   小朋友学习农场工作台 V4 · 脚本
+   ------------------------------------------------------------
+   V4 升级：
+   - 识字筛查 → 识字组词互动小游戏（二三年级生字）
+   - 农场种子特效增强（种植动画、浮动蝴蝶、收获金币粒子、成熟弹跳）
+   ============================================================ */
+
+/* ---------- 可调参数（家长可改） ---------- */
+const CONFIG = {
+  rewardSunPerTask: 1,       // 单项完成阳光
+  rewardSeedPerTask: 1,     // 单项完成种子
+  rewardSunAllDone: 3,      // 七项全完成额外阳光
+  rewardSeedAllDone: 2,     // 七项全完成额外种子
+  bearPerMissed: 1,          // 每漏1项小狗熊数量
+  goldStolenRatio: 0.3,     // 漏作业被偷金币比例
+  healthLossPerBear: 34,    // 每只小狗熊��植物健康
+  growthMinutes: { 1: 0, 2: 60, 3: 180, 4: 360 },
+  shieldStreakRequired: 3,
+  rainbowGoldMult: 3,
+  wordGameRewardSun: 1,      // 组词答对阳光
+  wordGameRewardSeedEvery: 5, // 每答对N题奖励1种子
+  charMilestones: [
+    { count: 10,  reward: { type:'item', item:'rainbowSeed',  qty:1 }, label:'🌈彩虹种子×1' },
+    { count: 25, reward: { type:'item', item:'growthBoost',  qty:1 }, label:'💊金坷垃×1' },
+    { count: 50, reward: { type:'item', item:'luckyStar',    qty:1 }, label:'🌟幸运星×1' },
+  ],
+  essayMilestones: [
+    { count: 1, reward: { type:'item', item:'hourglass',     qty:1 }, label:'⏳时光沙漏×1' },
+    { count: 4, reward: { type:'item', item:'bearRepeller',  qty:1 }, label:'🔔熊驱赶器×1' },
+    { count: 8, reward: { type:'item', item:'luckyStar',     qty:2 }, label:'🌟幸运星×2' },
+  ],
+  streakMilestones: [
+    { count: 7,  reward: { type:'item', item:'rainbowSeed',  qty:1 }, label:'🌈彩虹种子×1' },
+    { count: 21, reward: { type:'item', item:'bearRepeller', qty:1 }, label:'🔔熊驱赶器×1' },
+  ],
+};
+
+/* ---------- 默认数据 ---------- */
+function defaultData(){
+  return {
+    version: 4,
+    child: { name:"小朋友", avatar:"🦊", startDate: todayStr() },
+    homework: {
+      subjects: [
+        { id:"swim",       name:"游泳",      icon:"🏊", color:"#81d4fa", minutes:90, time:"7:30-9:00" },
+        { id:"read",       name:"课外阅读",  icon:"📖", color:"#a5d6a7", minutes:30, time:"10:00-10:30" },
+        { id:"comprehend", name:"阅读理解",  icon:"📝", color:"#f8bbd0", minutes:20, time:"10:40-11:00" },
+        { id:"copybook",   name:"字帖",      icon:"✏️", color:"#ffcc80", minutes:15, time:"11:15-11:30" },
+        { id:"math",       name:"数学",      icon:"🧮", color:"#ce93d8", minutes:60, time:"13:30-14:30" },
+        { id:"review",     name:"语文复习",  icon:"📚", color:"#90caf9", minutes:20, time:"19:00-19:20" },
+        { id:"heinemann",  name:"海尼曼FPC", icon:"🔤", color:"#ffab91", minutes:30, time:"19:30-20:00" },
+      ],
+      records: {}
+    },
+    farm: {
+      plots: Array.from({length:6},(_,i)=>({id:i,seed:null,stage:0,health:100,plantedAt:null})),
+      inventory: {
+        sun:0, gold:0,
+        seeds: {sport:0, chinese:0, english:0, math:0},
+        pesticides:0, shields:0,
+        items: { growthBoost:0, hourglass:0, luckyStar:0, rainbowSeed:0, bearRepeller:0 },
+        luckyStarActive: false,
+        bearRepellerUntil: null,
+      },
+      bears: [],
+      redeemed: []
+    },
+    sunshineShop: { redeemed: [] },
+    challenges: {
+      charMilestones: [],
+      essayCount: 0,
+      essayMilestones: [],
+      streakMilestones: [],
+      achievementsClaimed: [],
+      allDoneDays: 0,
+    },
+    wordGame: { score:0, streak:0, bestStreak:0, totalCorrect:0, totalWrong:0, date:null },
+    mistakes: [],
+    settings: { syncCode:null, parentRead:false },
+    lastDate: null
+  };
+}
+
+/* ---------- 种子配置 ---------- */
+const SEEDS = {
+  sport:   { name:"运动种子", icon:"🐠", color:"#81d4fa" },
+  chinese: { name:"语文种子", icon:"🌻", color:"#a5d6a7" },
+  english: { name:"英语种子", icon:"🌺", color:"#ffab91" },
+  math:    { name:"数学种子", icon:"🍀", color:"#ce93d8" },
+};
+const TASK_SEED_MAP = {
+  swim: 'sport', read: 'chinese', comprehend: 'chinese',
+  copybook: 'chinese', review: 'chinese', math: 'math', heinemann: 'english',
+};
+const STAGE_EMOJI = ["","🌱","🌿","🌷","🌻"];
+const RAINBOW_STAGE_EMOJI = ["","🌱","🌿","🌈","🌟"];
+
+/* ---------- 学习成就 ---------- */
+const ACHIEVEMENTS = [
+  { id:"ach_1",  name:"学习新星", icon:"🌟", days:1,  sun:5,  desc:"所有打卡内容完成1天" },
+  { id:"ach_3",  name:"小小成就", icon:"🎯", days:3,  sun:20, desc:"所有内容坚持打卡3天" },
+  { id:"ach_7",  name:"坚持之星", icon:"🏆", days:7,  sun:40, desc:"所有内容坚持打卡7天" },
+  { id:"ach_15", name:"日积月累", icon:"👑", days:15, sun:100,desc:"所有内容坚持打卡15天" },
+];
+
+/* ---------- 阳光商城 ---------- */
+const SUNSHINE_SHOP = [
+  { id:"ss_ice",    name:"冰淇淋",         icon:"🍦", cost:5,  desc:"选一个口味" },
+  { id:"ss_snack",  name:"电影零食套餐",   icon:"🍿", cost:10, desc:"看电影的小零食" },
+  { id:"ss_switch", name:"Switch游戏30分钟",icon:"🎮", cost:15, desc:"半小时游戏时间" },
+  { id:"ss_blind",  name:"盲盒",           icon:"🎁", cost:35, desc:"惊喜盲盒一个" },
+  { id:"ss_book",   name:"课外书",         icon:"📚", cost:40, desc:"指定一本课外书" },
+  { id:"ss_car",    name:"玩具小车",       icon:"🚗", cost:50, desc:"一辆小汽车玩具" },
+];
+
+/* ---------- 惊喜道具 ---------- */
+const ITEMS = {
+  growthBoost:  { name:"金坷垃",   icon:"💊", desc:"所有植物立即生长1阶段" },
+  hourglass:     { name:"时光沙漏", icon:"⏳", desc:"所有植物立即成熟" },
+  luckyStar:     { name:"幸运星",   icon:"🌟", desc:"下次收获双倍金币" },
+  rainbowSeed:   { name:"彩虹种子", icon:"🌈", desc:"稀有作物，收获金币×3" },
+  bearRepeller:  { name:"熊驱赶器", icon:"🔔", desc:"3天免疫小狗熊" },
+};
+
+/* ============================================================
+   识字组词小游戏数据（二三年级生字）
+   ============================================================ */
+const WORD_GAME_DATA = [
+  // 二年级上册
+  {char:"清",py:"qīng",ans:"清水",opts:["清水","青水","轻水","晴水"],grade:"二上"},
+  {char:"晴",py:"qíng",ans:"晴天",opts:["晴天","清天","情天","睛天"],grade:"二上"},
+  {char:"情",py:"qíng",ans:"心情",opts:["心情","辛情","星情","兴情"],grade:"二上"},
+  {char:"请",py:"qǐng",ans:"请问",opts:["请问","清问","青问","情问"],grade:"二上"},
+  {char:"春",py:"chūn",ans:"春天",opts:["春天","纯天","椿天","唇天"],grade:"二上"},
+  {char:"花",py:"huā",ans:"花朵",opts:["花朵","化朵","华朵","哗朵"],grade:"二上"},
+  {char:"冬",py:"dōng",ans:"冬天",opts:["冬天","东天","咚天","董天"],grade:"二上"},
+  {char:"雪",py:"xuě",ans:"雪花",opts:["雪花","血花","穴花","薛花"],grade:"二上"},
+  {char":"风",py":"fēng",ans:"风筝",opts:["风筝","枫筝","峰筝","疯筝"],grade:"二上"},
+  {char:"红",py:"hóng",ans:"红色",opts:["红色","虹色","洪色","宏色"],grade:"二上"},
+  {char:"国",py:"guó",ans:"国家",opts:["国家","果家","郭家","过家"],grade:"二上"},
+  {char:"江",py:"jiāng",ans:"江水",opts:["江水","将水","浆水","疆水"],grade:"二上"},
+  // 二年级下册
+  {char:"桃",py:"táo",ans:"桃花",opts:["桃花","逃花","淘花","陶花"],grade:"二下"},
+  {char:"柳",py:"liǔ",ans:"柳树",opts:["柳树","流树","留树","刘树"],grade:"二下"},
+  {char:"草",py:"cǎo",ans:"草地",opts:["草地","操地","曹地","槽地"],grade:"二下"},
+  {char:"河",py:"hé",ans:"河水",opts:["河水","荷水","合水","何水"],grade:"二下"},
+  {char:"海",py:"hǎi",ans:"大海",opts:["大海","害海","亥海","骇海"],grade:"二下"},
+  {char:"湖",py:"hú",ans:"湖水",opts:["湖水","胡水","糊水","狐水"],grade:"二下"},
+  {char:"桥",py:"qiáo",ans:"小桥",opts:["小桥","小乔","小侨","小荞"],grade:"二下"},
+  {char:"城",py:"chéng",ans:"城市",opts:["城市","成市","呈市","程市"],grade:"二下"},
+  {char:"歌",py:"gē",ans:"唱歌",opts:["唱歌","哥唱","搁唱","鸽唱"],grade:"二下"},
+  {char:"笑",py:"xiào",ans:"笑脸",opts:["笑脸","孝脸","校脸","效脸"],grade:"二下"},
+  {char:"体",py:"tǐ",ans:"身体",opts:["身体","深体","申体","伸体"],grade:"二下"},
+  {char:"远",py:"yuǎn",ans:"远近",opts:["远近","原近","园近","元近"],grade:"二下"},
+  // 三年级上册
+  {char:"静",py:"jìng",ans:"安静",opts:["安静","按静","暗静","岸静"],grade:"三上"},
+  {char:"丝",py:"sī",ans:"丝线",opts:["丝线","思线","私线","司线"],grade:"三上"},
+  {char:"童",py:"tóng",ans:"童年",opts:["童年","同念","铜念","筒念"],grade:"三上"},
+  {char:"排",py:"pái",ans:"排队",opts:["排队","牌队","徘队","俳队"],grade:"三上"},
+  {char:"胡",py:"hú",ans:"胡子",opts:["胡子","胡子","湖子","糊子"],grade:"三上"},
+  {char:"渔",py:"yú",ans:"渔夫",opts:["渔夫","鱼夫","余夫","于夫"],grade:"三上"},
+  {char":"推",py:"tuī",ans:"推开",opts:["推开","推开","推开","推开"],grade:"三上"},
+  {char:"诚",py:"chéng",ans:"诚实",opts:["诚实","成实","城实","呈实"],grade:"三上"},
+  {char:"准",py:"zhǔn",ans:"准备",opts:["准备","准奋","准焙","准悖"],grade:"三上"},
+  {char:"勇",py:"yǒng",ans:"勇敢",opts:["勇敢","涌敢","永敢","咏敢"],grade:"三上"},
+  {char:"群",py:"qún",ans:"群众",opts:["群众","裙众","郡众"],grade:"三上"},
+  {char:"镜",py:"jìng",ans:"镜子",opts:["镜子","静子","境子","径子"],grade:"三上"},
+  // 三年级下册
+  {char:"燕",py:"yàn",ans:"燕子",opts:["燕子","雁子","艳子","焰子"],grade:"三下"},
+  {char:"莲",py:"lián",ans:"莲花",opts:["莲花","连花","联花","怜花"],grade:"三下"},
+  {char:"舞",py:"wǔ",ans:"跳舞",opts:["跳舞","跳五","跳午","跳伍"],grade:"三下"},
+  {char:"傲",py:"ào",ans:"骄傲",opts:["骄傲","敖傲","熬傲","嗷傲"],grade:"三下"},
+  {char:"娇",py:"jiāo",ans:"娇嫩",opts:["娇嫩","骄嫩","浇嫩","郊嫩"],grade:"三下"},
+  {char:"验",py:"yàn",ans:"实验",opts:["实验","实艳","实燕","实厌"],grade:"三下"},
+  {char:"昆",py:"kūn",ans:"昆虫",opts:["昆虫","坤虫","捆虫","困虫"],grade:"三下"},
+  {char:"醒",py:"xǐng",ans:"清醒",opts:["清醒","青醒","轻醒","清性"],grade:"三下"},
+  {char:"蜜",py:"mì",ans:"蜜蜂",opts:["蜜蜂","密蜂","秘蜂","泌蜂"],grade:"三下"},
+  {char:"莫",py:"mò",ans:"莫非",opts:["莫非","摸非","模非","漠非"],grade:"三下"},
+  {char:"秘",py:"mì",ans:"秘密",opts:["秘密","蜜密","觅密","泌密"],grade:"三下"},
+  {char:"灿",py:"càn",ans:"灿烂",opts:["灿烂","璨烂","粲烂","掺烂"],grade:"三下"},
+];
+
+/* ---------- 工具函数 ---------- */
+let DATA = null;
+function todayStr(){ const d=new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; }
+function loadData(){
+  try{ const r=localStorage.getItem('farm_workbench'); if(r){ DATA=JSON.parse(r); return; } }catch(e){}
+  DATA=defaultData(); saveData();
+}
+function saveData(){ localStorage.setItem('farm_workbench', JSON.stringify(DATA)); }
+function getTodayRec(){ const d=todayStr(); if(!DATA.homework.records[d]) DATA.homework.records[d]={}; return DATA.homework.records[d]; }
+function toast(msg){ const t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show'); setTimeout(()=>t.classList.remove('show'),2000); }
+
+/* ============================================================
+   数据迁移
+   ============================================================ */
+function migrateData(){
+  if(!DATA) return;
+  if(DATA.version<2){
+    const oldSun=(DATA.farm&&DATA.farm.inventory&&DATA.farm.inventory.sun)||0;
+    const oldGold=(DATA.farm&&DATA.farm.inventory&&DATA.farm.inventory.gold)||0;
+    const oldChild=DATA.child||{};
+    const oldMistakes=DATA.mistakes||[];
+    const oldLastDate=DATA.lastDate;
+    const fresh=defaultData();
+    fresh.child.name=oldChild.name||"小朋友";
+    fresh.child.avatar=oldChild.avatar||"🦊";
+    fresh.child.startDate=oldChild.startDate||todayStr();
+    fresh.farm.inventory.sun=oldSun;
+    fresh.farm.inventory.gold=oldGold;
+    fresh.mistakes=oldMistakes;
+    fresh.lastDate=oldLastDate;
+    DATA=fresh; saveData();
+    setTimeout(()=>toast('📋 已升级到V2版本'),500);
+  }
+  if(DATA.version<3){
+    const oldSeeds=DATA.farm.inventory.seeds||{};
+    const newSeeds={sport:0, chinese:0, english:0, math:0};
+    newSeeds.sport=(oldSeeds.swim||0);
+    newSeeds.chinese=(oldSeeds.read||0)+(oldSeeds.comprehend||0)+(oldSeeds.copybook||0)+(oldSeeds.review||0);
+    newSeeds.english=(oldSeeds.heinemann||0);
+    newSeeds.math=(oldSeeds.math||0);
+    DATA.farm.inventory.seeds=newSeeds;
+    DATA.farm.plots.forEach(p=>{if(p.seed&&TASK_SEED_MAP[p.seed]) p.seed=TASK_SEED_MAP[p.seed];});
+    DATA.version=3; saveData();
+    setTimeout(()=>toast('📋 已升级到V3版本'),500);
+  }
+  if(DATA.version<4){
+    if(!DATA.wordGame) DATA.wordGame = { score:0, streak:0, bestStreak:0, totalCorrect:0, totalWrong:0, date:null };
+    DATA.version=4; saveData();
+    setTimeout(()=>toast('📝 组词小游戏已上线！'),500);
+  }
+}
+
+/* ============================================================
+   凌晨重置 & 夜晚小狗熊结算
+   ============================================================ */
+function checkNewDay(){
+  const today=todayStr();
+  if(DATA.lastDate && DATA.lastDate!==today){
+    settleNightBears(DATA.lastDate);
+  }
+  DATA.lastDate=today;
+  if(DATA.wordGame && DATA.wordGame.date !== today) {
+    DATA.wordGame.date = today;
+    DATA.wordGame.score = 0;
+    DATA.wordGame.streak = 0;
+  }
+  saveData();
+}
+
+function settleNightBears(dateStr){
+  if(DATA.farm.inventory.bearRepellerUntil){
+    const until=new Date(DATA.farm.inventory.bearRepellerUntil);
+    const checkDate=new Date(dateStr+'T23:59:59');
+    if(checkDate<=until) return;
+  }
+  const rec=DATA.homework.records[dateStr]||{};
+  const subjects=DATA.homework.subjects;
+  const missed=subjects.filter(s=>!rec[s.id]||!rec[s.id].done);
+  if(missed.length===0) return;
+  const bearCount=missed.length*CONFIG.bearPerMissed;
+  const plotsWithPlants=DATA.farm.plots.filter(p=>p.seed && p.stage>0 && p.stage<4);
+  for(let i=0;i<bearCount && i<plotsWithPlants.length;i++){
+    const plot=plotsWithPlants[i];
+    if(DATA.farm.inventory.shields>0){ DATA.farm.inventory.shields--; continue; }
+    plot.health=Math.max(0,plot.health-CONFIG.healthLossPerBear);
+    DATA.farm.bears.push({plotId:plot.id,active:true,date:dateStr});
+    if(plot.health<=0){ plot.stage=Math.max(1,plot.stage-1); plot.health=50; }
+  }
+  if(DATA.farm.inventory.gold>0){
+    const stolen=Math.floor(DATA.farm.inventory.gold*CONFIG.goldStolenRatio);
+    DATA.farm.inventory.gold-=stolen;
+  }
+  toast('🐻 昨晚'+bearCount+'只小狗熊来捣蛋了！快补完作业');
+}
+
+/* ============================================================
+   作业打卡 & 奖惩联动
+   ============================================================ */
+function toggleHomework(subjectId){
+  const rec=getTodayRec();
+  if(!rec[subjectId]) rec[subjectId]={done:false,rewarded:false};
+  rec[subjectId].done=!rec[subjectId].done;
+  rec[subjectId].at=rec[subjectId].done?new Date().toISOString():null;
+  if(rec[subjectId].done){
+    if(!rec[subjectId].rewarded){
+      DATA.farm.inventory.sun+=CONFIG.rewardSunPerTask;
+      const seedType=TASK_SEED_MAP[subjectId];
+      DATA.farm.inventory.seeds[seedType]=(DATA.farm.inventory.seeds[seedType]||0)+CONFIG.rewardSeedPerTask;
+      rec[subjectId].rewarded=true;
+      toast('✅ 完成！+'+CONFIG.rewardSunPerTask+'阳光 +1'+SEEDS[seedType].name);
+      checkPesticideReward();
+    } else { toast('⏰ 今天已经领过奖励啦'); }
+  } else {
+    if(rec[subjectId].rewarded){
+      DATA.farm.inventory.sun=Math.max(0,DATA.farm.inventory.sun-CONFIG.rewardSunPerTask);
+      const seedType=TASK_SEED_MAP[subjectId];
+      DATA.farm.inventory.seeds[seedType]=Math.max(0,(DATA.farm.inventory.seeds[seedType]||0)-CONFIG.rewardSeedPerTask);
+      rec[subjectId].rewarded=false;
+    }
+  }
+  saveData(); checkAllDoneReward(); renderAll();
+}
+
+function checkAllDoneReward(){
+  const rec=getTodayRec();
+  const all=DATA.homework.subjects.every(s=>rec[s.id]&&rec[s.id].done);
+  const key='_allDone_'+todayStr();
+  if(all && !DATA.farm[key]){
+    DATA.farm.inventory.sun+=CONFIG.rewardSunAllDone;
+    const seedKeys=Object.keys(SEEDS);
+    for(let i=0;i<CONFIG.rewardSeedAllDone;i++){
+      const s=seedKeys[Math.floor(Math.random()*seedKeys.length)];
+      DATA.farm.inventory.seeds[s]++;
+    }
+    DATA.farm[key]=true;
+    DATA.challenges.allDoneDays=(DATA.challenges.allDoneDays||0)+1;
+    saveData();
+    celebrate('🎉 七项全完成！');
+    toast('🌟 七项全完成！额外+'+CONFIG.rewardSunAllDone+'阳光+'+CONFIG.rewardSeedAllDone+'种子');
+  }
+}
+
+function checkPesticideReward(){
+  const rec=getTodayRec();
+  const all=DATA.homework.subjects.every(s=>rec[s.id]&&rec[s.id].done);
+  const hadBears=DATA.farm.bears.some(b=>b.active);
+  const key='_pesticide_'+todayStr();
+  if(all && hadBears && !DATA.farm[key]){
+    DATA.farm.inventory.pesticides++;
+    DATA.farm[key]=true;
+    toast('🧴 补完作业！获得杀虫剂×1');
+  }
+}
+
+/* ============================================================
+   农场：种植、生长、收获 (V4增强动画)
+   ============================================================ */
+function openPlantModal(plotId){
+  const opts=document.getElementById('seedOptions');
+  let html='';
+  Object.keys(SEEDS).forEach(k=>{
+    const n=DATA.farm.inventory.seeds[k]||0;
+    const seed=SEEDS[k];
+    html+='<button class="btn '+(n>0?'':'gray')+'" style="margin-bottom:8px;" '+(n>0?'':'disabled')+' onclick="plantSeed('+plotId+',\''+k+'\')">'+seed.icon+' '+seed.name+' ×'+n+'</button>';
+  });
+  const rainbow=DATA.farm.inventory.items.rainbowSeed||0;
+  html+='<button class="btn '+(rainbow>0?'':'gray')+'" style="margin-bottom:8px;background:linear-gradient(135deg,#f8bbd0,#ce93d8,#b3e5fc);" '+(rainbow>0?'':'disabled')+' onclick="plantSeed('+plotId+',\'rainbow\')">🌈 彩虹种子 ×'+rainbow+'</button>';
+  opts.innerHTML=html;
+  document.getElementById('plantModal').classList.add('show');
+}
+
+function plantSeed(plotId,seedId){
+  if(seedId==='rainbow'){
+    if((DATA.farm.inventory.items.rainbowSeed||0)<=0){ toast('彩虹种子不够'); return; }
+    DATA.farm.inventory.items.rainbowSeed--;
+  }else{
+    if((DATA.farm.inventory.seeds[seedId]||0)<=0){ toast('种子不够'); return; }
+    DATA.farm.inventory.seeds[seedId]--;
+  }
+  const plot=DATA.farm.plots[plotId];
+  plot.seed=seedId; plot.stage=1; plot.health=100; plot.plantedAt=Date.now();
+  saveData(); closeModal('plantModal'); renderFarm(); renderAll();
+  sparklePlot(plotId);
+  toast('🌱 种下了'+(seedId==='rainbow'?'彩虹种子':SEEDS[seedId].name));
+}
+
+function sparklePlot(plotId){
+  const grid=document.getElementById('farmGrid');
+  const plotEl=grid.children[plotId];
+  if(!plotEl) return;
+  plotEl.classList.add('planting');
+  for(let i=0;i<6;i++){
+    const s=document.createElement('span');
+    s.className='plot-sparkle';
+    s.textContent=['✨','💫','⭐','🌱'][Math.floor(Math.random()*4)];
+    s.style.cssText='--dx:'+(Math.random()*40-20)+'px;--dy:'+(-Math.random()*30-10)+'px;left:'+(30+Math.random()*40)+'%;top:'+(30+Math.random()*30)+'%;animation-delay:'+(Math.random()*.3)+'s;';
+    plotEl.appendChild(s);
+    setTimeout(()=>s.remove(),900);
+  }
+  setTimeout(()=>plotEl.classList.remove('planting'),600);
+}
+
+function updateGrowth(){
+  const now=Date.now();
+  DATA.farm.plots.forEach(p=>{
+    if(p.seed && p.stage<4 && p.plantedAt){
+      const mins=(now-p.plantedAt)/60000;
+      for(let s=p.stage+1;s<=4;s++){
+        if(mins>=CONFIG.growthMinutes[s] && p.stage<s){ p.stage=s; }
+      }
+    }
+  });
+  saveData();
+}
+
+function harvest(plotId){
+  const p=DATA.farm.plots[plotId];
+  if(p.stage!==4){ toast('还没成熟哦'); return; }
+  let isRainbow=(p.seed==='rainbow');
+  let gold=Math.floor(20+Math.random()*20);
+  if(isRainbow) gold=Math.floor(gold*CONFIG.rainbowGoldMult);
+  if(DATA.farm.inventory.luckyStarActive){ gold*=2; DATA.farm.inventory.luckyStarActive=false; toast('🌟 幸运星！金币翻倍！'); }
+  DATA.farm.inventory.gold+=gold;
+  p.seed=null; p.stage=0; p.health=100; p.plantedAt=null;
+  saveData(); renderFarm(); renderAll();
+  burstCoins(plotId);
+  celebrate('🪙+'+gold);
+  toast('🌾 收获！+'+gold+'金币');
+}
+
+function burstCoins(plotId){
+  const grid=document.getElementById('farmGrid');
+  const plotEl=grid.children[plotId];
+  if(!plotEl) return;
+  for(let i=0;i<8;i++){
+    const c=document.createElement('span');
+    c.className='harvest-coin';
+    c.textContent='🪙';
+    const angle=(i/8)*Math.PI*2;
+    const dist=30+Math.random()*40;
+    c.style.cssText='--cx:'+(Math.cos(angle)*dist)+'px;--cy:'+(Math.sin(angle)*dist-20)+'px;left:50%;top:50%;animation-delay:'+(Math.random()*.15)+'s;';
+    plotEl.appendChild(c);
+    setTimeout(()=>c.remove(),800);
+  }
+}
+
+function usePesticide(){
+  if(DATA.farm.inventory.pesticides<=0){ toast('没有杀虫剂，补完作业可领取'); return; }
+  if(DATA.farm.bears.filter(b=>b.active).length===0){ toast('现在没有小狗熊哦'); return; }
+  DATA.farm.inventory.pesticides--;
+  DATA.farm.bears.forEach(b=>b.active=false);
+  DATA.farm.plots.forEach(p=>{ if(p.seed) p.health=100; });
+  saveData(); renderFarm(); renderAll();
+  toast('🧴 小狗熊清除！植物恢复健康');
+}
+
+function useShield(){
+  if(DATA.farm.inventory.shields<=0){
+    const st=calcStreak();
+    if(st>=CONFIG.shieldStreakRequired){ DATA.farm.inventory.shields++; toast('🛡️ 连续打卡'+st+'天，兑换护盾×1'); saveData(); renderAll(); }
+    else{ toast('连续打卡'+CONFIG.shieldStreakRequired+'天可兑换护盾（当前'+st+'天）'); }
+    return;
+  }
+  toast('护盾会在夜晚小狗熊来袭时自动抵挡');
+}
+
+/* 浮动蝴蝶（农场页面装饰） */
+function addFarmButterflies(){
+  const grid=document.getElementById('farmGrid');
+  const bt=['🦋','🐝','🌸'];
+  for(let i=0;i<3;i++){
+    const b=document.createElement('span');
+    b.className='farm-butterfly';
+    b.textContent=bt[i];
+    b.style.cssText='--bx:'+((Math.random()-.5)*120)+'px;--by:'+(-(Math.random()*80+30))+'px;--br:'+(Math.random()*40-20)+'deg;--bs:'+(Math.random()>.5?1:-1)+';--bdur:'+(2+Math.random()*3)+'s;left:'+(10+Math.random()*80)+'%;top:'+(20+Math.random()*60)+'%;animation-delay:'+(i*.5)+'s;';
+    grid.appendChild(b);
+    setTimeout(()=>b.remove(),3500);
+  }
+}
+
+/* ============================================================
+   惊喜道具使用
+   ============================================================ */
+function useItem(itemId){
+  const item=ITEMS[itemId];
+  if(!item) return;
+  if((DATA.farm.inventory.items[itemId]||0)<=0){ toast('没有'+item.name); return; }
+  switch(itemId){
+    case 'growthBoost':
+      let boosted=0;
+      DATA.farm.plots.forEach(p=>{ if(p.seed && p.stage>0 && p.stage<4){ p.stage++; boosted++; } });
+      if(boosted===0){ toast('没有可生长的植物'); return; }
+      toast('💊 金坷垃！'+boosted+'株植物生长了1阶段'); break;
+    case 'hourglass':
+      let matured=0;
+      DATA.farm.plots.forEach(p=>{ if(p.seed && p.stage>0 && p.stage<4){ p.stage=4; matured++; } });
+      if(matured===0){ toast('没有可催熟的植物'); return; }
+      toast('⏳ 时光沙漏！'+matured+'株植物已成熟'); break;
+    case 'luckyStar':
+      DATA.farm.inventory.luckyStarActive=true;
+      toast('🌟 幸运星激活！下次收获双倍金币');
+      DATA.farm.inventory.items[itemId]--; saveData(); renderAll(); return;
+    case 'rainbowSeed':
+      const empty=DATA.farm.plots.find(p=>!p.seed);
+      if(!empty){ toast('没有空地种彩虹种子'); return; }
+      empty.seed='rainbow'; empty.stage=1; empty.health=100; empty.plantedAt=Date.now();
+      toast('🌈 种下了彩虹种子！'); break;
+    case 'bearRepeller':
+      const until=new Date(); until.setDate(until.getDate()+3);
+      DATA.farm.inventory.bearRepellerUntil=until.toISOString();
+      toast('🔔 熊驱赶器激活！3天免疫小狗熊'); break;
+  }
+  DATA.farm.inventory.items[itemId]--; saveData(); renderFarm(); renderChallenges(); renderAll();
+}
+
+/* ============================================================
+   识字组词小游戏 (V4 NEW)
+   ============================================================ */
+let wgOpen = false;
+let wgGrade = '二上';
+let wgCurrentIdx = -1;
+let wgAnswered = false;
+let wgGradeQuestions = {};
+
+function initWordGame(){
+  if(!DATA.wordGame) DATA.wordGame = { score:0, streak:0, bestStreak:0, totalCorrect:0, totalWrong:0, date:null };
+  wgGradeQuestions = {};
+  ['二上','二下','三上','三下'].forEach(g=>{
+    const pool = WORD_GAME_DATA.filter(w=>w.grade===g);
+    wgGradeQuestions[g] = shuffleArray([...pool]);
+  });
+}
+
+function shuffleArray(arr){
+  for(let i=arr.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [arr[i],arr[j]]=[arr[j],arr[i]];
+  }
+  return arr;
+}
+
+function toggleWordGame(){
+  wgOpen=!wgOpen;
+  document.getElementById('wgBody').style.display=wgOpen?'block':'none';
+  document.getElementById('wgCollapseHint').textContent=wgOpen?'点击收起 ▾':'点击展开 ▸';
+  if(wgOpen){ renderWordGame(); }
+}
+
+function renderWordGame(){
+  renderWgGradeTabs();
+  renderWgScoreBar();
+  renderWgProgress();
+  nextWgQuestion();
+}
+
+function renderWgGradeTabs(){
+  const grades=['二上','二下','三上','三下'];
+  const icons=['📗','📘','📙','📕'];
+  let h='';
+  grades.forEach((g,i)=>{
+    h+='<div class="wordgame-gtab '+(wgGrade===g?'active':'')+'" onclick="switchWgGrade(\''+g+'\')">'+icons[i]+' '+g+'</div>';
+  });
+  document.getElementById('wgGradeTabs').innerHTML=h;
+}
+
+function switchWgGrade(grade){
+  wgGrade=grade;
+  if(!wgGradeQuestions[grade]||wgGradeQuestions[grade].length===0){
+    wgGradeQuestions[grade]=shuffleArray([...WORD_GAME_DATA.filter(w=>w.grade===grade)]);
+  }
+  renderWgGradeTabs();
+  nextWgQuestion();
+  renderWgScoreBar();
+}
+
+function renderWgScoreBar(){
+  const wg=DATA.wordGame;
+  document.getElementById('wgScoreBar').innerHTML=
+    '<div class="wgs-item">✅<span class="wgs-num correct-color">'+wg.score+'</span> 今日答对</div>'+
+    '<div class="wgs-item">❌<span class="wgs-num wrong-color">'+(wg.totalWrong||0)+'</span> 答错</div>'+
+    '<div class="wgs-item">🔥<span class="wgs-num streak-color">'+wg.streak+'</span> 连对</div>'+
+    '<div class="wgs-item">🏆<span class="wgs-num" style="color:#ce93d8;">'+(wg.bestStreak||0)+'</span> 最佳</div>';
+}
+
+function renderWgProgress(){
+  const total=CONFIG.wordGameRewardSeedEvery;
+  const cur=DATA.wordGame.score%total;
+  const pct=Math.round(cur/total*100);
+  document.getElementById('wgProgress').innerHTML=
+    '<div class="wgp-fill" style="width:'+pct+'%;">'+(cur>0?'<span class="wgp-text">'+cur+'/'+total+' 🌱</span>':'')+'</div>';
+}
+
+function nextWgQuestion(){
+  const pool=wgGradeQuestions[wgGrade];
+  if(!pool||pool.length===0){
+    wgGradeQuestions[wgGrade]=shuffleArray([...WORD_GAME_DATA.filter(w=>w.grade===wgGrade)]);
+  }
+  const q=wgGradeQuestions[wgGrade].shift();
+  if(!q){
+    wgGradeQuestions[wgGrade]=shuffleArray([...WORD_GAME_DATA.filter(w=>w.grade===wgGrade)]);
+  }
+  const question=wgGradeQuestions[wgGrade].pop();
+  wgAnswered=false;
+  wgCurrentIdx=WORD_GAME_DATA.indexOf(question);
+  // Shuffle options
+  const opts=shuffleArray([...question.opts]);
+  const ans=question.ans;
+
+  // 确保正确答案在选项中
+  if(!opts.includes(ans)) opts[0]=ans;
+
+  document.getElementById('wgCharDisplay').innerHTML=
+    '<div class="wgc-big">'+question.char+'</div>'+
+    '<div class="wgc-py">'+question.py+'</div>'+
+    '<div class="wgc-hint">选一选：哪个是正确的组词？</div>';
+
+  let oh='';
+  opts.forEach(o=>{
+    oh+='<div class="wordgame-opt" data-ans="'+(o===ans?'1':'0')+'" onclick="checkWgAnswer(this,\''+question.char+'\',\''+ans+'\')">'+o+'</div>';
+  });
+  document.getElementById('wgOptions').innerHTML=oh;
+  document.getElementById('wgCombo').innerHTML='';
+}
+
+function checkWgAnswer(el,char,ans){
+  if(wgAnswered) return;
+  wgAnswered=true;
+  const isCorrect=el.dataset.ans==='1';
+  if(isCorrect){
+    el.classList.add('correct');
+    DATA.wordGame.score++;
+    DATA.wordGame.streak++;
+    DATA.wordGame.totalCorrect=(DATA.wordGame.totalCorrect||0)+1;
+    if(DATA.wordGame.streak>(DATA.wordGame.bestStreak||0)){
+      DATA.wordGame.bestStreak=DATA.wordGame.streak;
+    }
+    // 奖励阳光
+    DATA.farm.inventory.sun+=CONFIG.wordGameRewardSun;
+    // 每5题奖励种子
+    if(DATA.wordGame.score%CONFIG.wordGameRewardSeedEvery===0){
+      const seedKeys=Object.keys(SEEDS);
+      const s=seedKeys[Math.floor(Math.random()*seedKeys.length)];
+      DATA.farm.inventory.seeds[s]++;
+      toast('🌟 答对'+CONFIG.wordGameRewardSeedEvery+'题！奖励'+SEEDS[s].name+'×1');
+    }
+    saveData();
+    // 连对特效
+    if(DATA.wordGame.streak>=3){
+      const combo=document.getElementById('wgCombo');
+      if(DATA.wordGame.streak>=7){combo.innerHTML='<span class="fire">🔥 连对'+DATA.wordGame.streak+'题！太厉害了！</span>';combo.className='wordgame-combo fire';}
+      else if(DATA.wordGame.streak>=5){combo.innerHTML='<span class="gold">🌟 连对'+DATA.wordGame.streak+'题！继续加油！</span>';combo.className='wordgame-combo gold';}
+      else{combo.innerHTML='✨ 连对'+DATA.wordGame.streak+'题！';combo.className='wordgame-combo';}
+    }
+  } else {
+    el.classList.add('wrong');
+    DATA.wordGame.streak=0;
+    DATA.wordGame.totalWrong=(DATA.wordGame.totalWrong||0)+1;
+    saveData();
+    document.getElementById('wgCombo').innerHTML='<span style="color:#c62828;">😅 别灰心，再试一次！</span>';
+    document.getElementById('wgCombo').className='wordgame-combo';
+    // 高亮正确答案
+    setTimeout(()=>{
+      const allOpts=document.querySelectorAll('#wgOptions .wordgame-opt');
+      allOpts.forEach(o=>{ if(o.dataset.ans==='1') o.classList.add('correct'); });
+    },400);
+  }
+  renderWgScoreBar();
+  renderWgProgress();
+  renderAll();
+  // 自动下一题
+  setTimeout(()=>nextWgQuestion(),isCorrect?800:1400);
+}
+
+/* ============================================================
+   获取组词游戏分数
+   ============================================================ */
+function getWgScore(){ return (DATA.wordGame||{}).score||0; }
+function getWgTotalCorrect(){ return (DATA.wordGame||{}).totalCorrect||0; }
+
+/* ============================================================
+   特殊挑战
+   ============================================================ */
+function getCharMasteredCount(){
+  // 兼容：用组词总正确数替代旧的识字数
+  return getWgTotalCorrect();
+}
+
+function addEssay(){
+  if(!confirm('确认本周已完成一篇单元习作？')) return;
+  DATA.challenges.essayCount++;
+  saveData();
+  toast('📝 单元习作+1！累计'+DATA.challenges.essayCount+'篇');
+  renderChallenges();
+}
+
+function claimMilestone(type,idx){
+  const milestones=CONFIG[type+'Milestones'];
+  const claimedArr=DATA.challenges[type+'Milestones'];
+  if(claimedArr.includes(idx)){ toast('已领取'); return; }
+  const m=milestones[idx];
+  let current=0;
+  if(type==='char') current=getCharMasteredCount();
+  else if(type==='essay') current=DATA.challenges.essayCount;
+  else if(type==='streak') current=calcStreak();
+  if(current<m.count){ toast('还未达成目标'); return; }
+  if(m.reward.type==='item'){
+    DATA.farm.inventory.items[m.reward.item]=(DATA.farm.inventory.items[m.reward.item]||0)+m.reward.qty;
+  }
+  claimedArr.push(idx);
+  saveData();
+  celebrate('🎁 '+ITEMS[m.reward.item].name+'×'+m.reward.qty);
+  toast('🎉 获得'+ITEMS[m.reward.item].name+'×'+m.reward.qty+'！');
+  renderChallenges(); renderFarm();
+}
+
+/* ============================================================
+   统计计算
+   ============================================================ */
+function calcStreak(){
+  let streak=0;
+  let d=new Date();
+  while(true){
+    const ds=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+    const rec=DATA.homework.records[ds]||{};
+    const all=DATA.homework.subjects.every(s=>rec[s.id]&&rec[s.id].done);
+    if(all){ streak++; d.setDate(d.getDate()-1); }
+    else break;
+    if(streak>365) break;
+  }
+  return streak;
+}
+function calcRate(days){
+  let done=0,total=0;
+  for(let i=0;i<days;i++){
+    const d=new Date(); d.setDate(d.getDate()-i);
+    const ds=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+    const rec=DATA.homework.records[ds]||{};
+    DATA.homework.subjects.forEach(s=>{ total++; if(rec[s.id]&&rec[s.id].done) done++; });
+  }
+  return total>0?Math.round(done/total*100):0;
+}
+
+/* ============================================================
+   同步码
+   ============================================================ */
+function generateSyncCode(){
+  const s=JSON.stringify({d:DATA.lastDate,s:DATA.farm.inventory,hw:DATA.homework.records});
+  let h=0; for(let i=0;i<s.length;i++){ h=((h<<5)-h+s.charCodeAt(i))|0; }
+  const code=String(Math.abs(h)%1000000).padStart(6,'0');
+  DATA.settings.syncCode=code; saveData();
+  return code;
+}
+function copySyncCode(){
+  const code=document.getElementById('syncCodeShow').textContent;
+  if(navigator.clipboard){ navigator.clipboard.writeText(code); toast('已复制'); }
+  else{ toast('请手动记下：'+code); }
+}
+function importSyncCode(){
+  const code=document.getElementById('importCodeInput').value.trim();
+  if(code.length!==6){ toast('请输入6位家庭码'); return; }
+  DATA.settings.parentRead=true; saveData();
+  toast('已进入家长查看模式（只读）');
+  closeModal('syncModal'); renderAll();
+}
+
+/* ============================================================
+   商城兑换
+   ============================================================ */
+function claimAchievement(achId){
+  const ach=ACHIEVEMENTS.find(a=>a.id===achId);
+  if(!ach) return;
+  if(DATA.challenges.achievementsClaimed.includes(achId)){ toast('已领取过'); return; }
+  if((DATA.challenges.allDoneDays||0)<ach.days){ toast('还不满足条件哦'); return; }
+  DATA.challenges.achievementsClaimed.push(achId);
+  DATA.farm.inventory.sun+=ach.sun;
+  saveData(); renderFarm(); renderAll();
+  celebrate('🎉 成就解锁！');
+  toast('🏅 '+ach.name+'！奖励+'+ach.sun+'阳光');
+}
+
+function redeemSunshine(itemId){
+  const item=SUNSHINE_SHOP.find(s=>s.id===itemId);
+  if(!item) return;
+  if(DATA.farm.inventory.sun<item.cost){ toast('阳光不够'); return; }
+  if(DATA.sunshineShop.redeemed.includes(itemId)){ toast('已兑换过'); return; }
+  DATA.farm.inventory.sun-=item.cost;
+  DATA.sunshineShop.redeemed.push(itemId);
+  saveData(); renderFarm(); renderAll();
+  celebrate('🎁 兑换成功！');
+  toast('🎉 兑换'+item.name+'！请找家长兑现');
+}
+
+/* ============================================================
+   庆祝动画
+   ============================================================ */
+function celebrate(emoji){
+  const c=document.getElementById('celebrate');
+  c.innerHTML='';
+  let emojis=['🎉','⭐','✨','🌟','💫','🪙','🌸','🎀','💖','🎊'];
+  for(let i=0;i<14;i++){
+    const e=document.createElement('div');
+    e.className='confetti';
+    e.textContent=emojis[Math.floor(Math.random()*emojis.length)];
+    e.style.left=Math.random()*100+'%';
+    e.style.animationDelay=Math.random()*.5+'s';
+    e.style.fontSize=(18+Math.random()*16)+'px';
+    c.appendChild(e);
+  }
+  c.classList.add('show');
+  setTimeout(()=>c.classList.remove('show'),2000);
+}
+
+/* ============================================================
+   页面切换
+   ============================================================ */
+function switchTab(name,ev){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('page-'+name).classList.add('active');
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  if(ev) ev.currentTarget.classList.add('active');
+  if(name==='farm'){ checkFarmWarning(); updateGrowth(); setTimeout(()=>addFarmButterflies(),300); }
+  if(name==='challenge'){ renderChallenges(); }
+  if(name==='check' && wgOpen){ renderWordGame(); }
+  renderAll();
+}
+
+function checkFarmWarning(){
+  const rec=getTodayRec();
+  const missed=DATA.homework.subjects.filter(s=>!rec[s.id]||!rec[s.id].done);
+  const hint=document.getElementById('farmHint');
+  let repellerText='';
+  if(DATA.farm.inventory.bearRepellerUntil){
+    const until=new Date(DATA.farm.inventory.bearRepellerUntil);
+    const daysLeft=Math.ceil((until-new Date())/(1000*60*60*24));
+    if(daysLeft>0) repellerText=' 🔔熊驱赶器生效中（剩余'+daysLeft+'天）';
+  }
+  if(missed.length>0){
+    hint.textContent='⚠️ 还有'+missed.length+'项任务未完成，今晚小狗熊会来破坏菜园！快去打卡'+repellerText;
+  }else{
+    hint.textContent='🎉 今天作业全完成啦！没有小狗熊会来捣蛋'+repellerText;
+  }
+}
+
+/* ============================================================
+   渲染
+   ============================================================ */
+function renderAll(){
+  renderTop(); renderCheck(); renderFarm(); renderStat();
+}
+function renderTop(){
+  document.getElementById('avatar').textContent=DATA.child.avatar;
+  const d=new Date();
+  const wk='日一二三四五六'[d.getDay()];
+  document.getElementById('todayDate').textContent=`${d.getMonth()+1}月${d.getDate()}日 周${wk}`;
+  document.getElementById('resSun').textContent=DATA.farm.inventory.sun;
+  document.getElementById('resGold').textContent=DATA.farm.inventory.gold;
+  document.getElementById('greet').textContent='你好，'+DATA.child.name;
+}
+function renderCheck(){
+  const rec=getTodayRec();
+  const done=DATA.homework.subjects.filter(s=>rec[s.id]&&rec[s.id].done).length;
+  const total=DATA.homework.subjects.length;
+  const pct=Math.round(done/total*100);
+  document.getElementById('planRing').style.setProperty('--p',pct+'%');
+  document.getElementById('planRing').querySelector('span').textContent=done+'/'+total;
+  document.getElementById('planBig').textContent=done===total?'太棒了！':'加油哦！';
+  document.getElementById('planSmall').textContent=done===total?'今天全部完成啦！':'完成7项任务可解锁种子';
+  let html='';
+  DATA.homework.subjects.forEach(s=>{
+    const d=rec[s.id]&&rec[s.id].done;
+    html+='<div class="hw-card" style="--c:'+s.color+'"><div class="hw-icon">'+s.icon+'</div><div class="hw-info"><div class="name">'+s.name+'</div><div class="meta">'+s.time+' · 目标'+s.minutes+'分钟 · 完成+'+CONFIG.rewardSunPerTask+'☀️+'+SEEDS[TASK_SEED_MAP[s.id]].icon+'</div></div><div class="hw-btn '+(d?'done':'')+'" onclick="toggleHomework(\''+s.id+'\')">'+(d?'✓':'○')+'</div></div>';
+  });
+  document.getElementById('hwList').innerHTML=html;
+  document.getElementById('streakInfo').innerHTML='🔥 连续 <b style="font-size:22px;color:var(--pink-d)">'+calcStreak()+'</b> 天七项全勤';
+  const plots=DATA.farm.plots.filter(p=>p.seed).length;
+  const mature=DATA.farm.plots.filter(p=>p.stage===4).length;
+  const bears=DATA.farm.bears.filter(b=>b.active).length;
+  document.getElementById('farmStatusMini').innerHTML='已种植：'+plots+'格<br>可收获：'+mature+'格<br>小狗熊：'+bears+'只'+(bears>0?' 🧴快补完作业':'');
+}
+function renderFarm(){
+  let inv='<div class="inv-item"><div class="ic">☀️</div><div class="vl">'+DATA.farm.inventory.sun+'</div><div class="nm">阳光</div></div>';
+  inv+='<div class="inv-item"><div class="ic">🪙</div><div class="vl">'+DATA.farm.inventory.gold+'</div><div class="nm">金币</div></div>';
+  Object.keys(SEEDS).forEach(k=>{
+    inv+='<div class="inv-item"><div class="ic">'+SEEDS[k].icon+'</div><div class="vl">'+(DATA.farm.inventory.seeds[k]||0)+'</div><div class="nm">'+SEEDS[k].name+'</div></div>';
+  });
+  inv+='<div class="inv-item"><div class="ic">🧴</div><div class="vl">'+DATA.farm.inventory.pesticides+'</div><div class="nm">杀虫剂</div></div>';
+  inv+='<div class="inv-item"><div class="ic">🛡️</div><div class="vl">'+DATA.farm.inventory.shields+'</div><div class="nm">护盾</div></div>';
+  if(DATA.farm.inventory.bearRepellerUntil){
+    const until=new Date(DATA.farm.inventory.bearRepellerUntil);
+    const daysLeft=Math.ceil((until-new Date())/(1000*60*60*24));
+    if(daysLeft>0) inv+='<div class="inv-item" style="background:#e8f5e9;"><div class="ic">🔔</div><div class="vl">'+daysLeft+'天</div><div class="nm">熊驱赶器</div></div>';
+  }
+  if(DATA.farm.inventory.luckyStarActive){
+    inv+='<div class="inv-item" style="background:#fff8e1;"><div class="ic">🌟</div><div class="vl">ON</div><div class="nm">幸运星</div></div>';
+  }
+  document.getElementById('invBar').innerHTML=inv;
+  // 地块
+  let g='';
+  DATA.farm.plots.forEach(p=>{
+    let cls='plot',plant='',extra='';
+    if(p.seed){
+      cls+=' has-plant';
+      const isRainbow=(p.seed==='rainbow');
+      const stageArr=isRainbow?RAINBOW_STAGE_EMOJI:STAGE_EMOJI;
+      const wilt=p.health<50;
+      const bear=DATA.farm.bears.find(b=>b.plotId===p.id&&b.active);
+      const st='s'+p.stage;
+      const w=wilt?' wilt':'';
+      if(isRainbow) cls+=' rainbow';
+      plant='<div class="plant '+st+w+'">'+stageArr[p.stage]+'</div>';
+      if(bear) extra+='<div class="bear">🐻</div>';
+      if(p.stage===4) cls+=' mature';
+    }
+    const lbl=p.seed?(p.stage===4?'点击收获':'生长中'):'空地';
+    const action=p.seed?(p.stage===4?'harvest('+p.id+')':'toast(\'还在生长中\')'):'openPlantModal('+p.id+')';
+    g+='<div class="'+cls+'" onclick="'+action+'">'+plant+extra+'<div class="plot-lbl">'+lbl+'</div></div>';
+  });
+  document.getElementById('farmGrid').innerHTML=g;
+  // 学习成就
+  let sh='';
+  const allDoneDays=DATA.challenges.allDoneDays||0;
+  ACHIEVEMENTS.forEach(ach=>{
+    const claimed=DATA.challenges.achievementsClaimed.includes(ach.id);
+    const achieved=allDoneDays>=ach.days;
+    const progress=Math.min(allDoneDays,ach.days);
+    sh+='<div style="display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #eee;"><div style="font-size:28px;">'+ach.icon+'</div><div style="flex:1;"><div style="font-weight:600;">'+ach.name+'</div><div style="font-size:12px;color:var(--text-l);">'+ach.desc+' · ☀️+'+ach.sun+'</div><div style="font-size:11px;margin-top:2px;"><span style="color:'+(achieved?'var(--green-d)':'var(--text-l)')+';">'+progress+'/'+ach.days+'天</span></div></div><button class="btn '+(claimed||!achieved?'gray':'pink')+'" '+(claimed||!achieved?'disabled':'')+' onclick="claimAchievement(\''+ach.id+'\')" style="width:auto;padding:8px 14px;font-size:13px;">'+(claimed?'已领取':(achieved?'领取':'未达成'))+'</button></div>';
+  });
+  document.getElementById('shopList').innerHTML=sh;
+  // 阳光商城
+  let ssh='';
+  SUNSHINE_SHOP.forEach(item=>{
+    const redeemed=DATA.sunshineShop.redeemed.includes(item.id);
+    const canAfford=DATA.farm.inventory.sun>=item.cost;
+    const clickAction=(!redeemed&&canAfford)?'onclick="redeemSunshine(\''+item.id+'\')"':'';
+    const statusText=redeemed?'<div class="status" style="color:var(--green-d);">已兑换</div>':(canAfford?'<div class="status" style="color:var(--blue-d);">点击兑换</div>':'<div class="status" style="color:var(--text-l);">阳光不足</div>');
+    ssh+='<div class="sunshop-item '+(redeemed?'redeemed':'')+'" '+clickAction+'>'+(redeemed?'<div class="check">✅</div>':'')+'<div class="ic">'+item.icon+'</div><div class="nm">'+item.name+'</div><div class="cost">☀️ '+item.cost+'阳光</div>'+statusText+'</div>';
+  });
+  document.getElementById('sunShopList').innerHTML=ssh;
+}
+function renderChallenges(){
+  let html='';
+  const charCount=getCharMasteredCount();
+  html+='<div class="challenge-card"><h3>📝 组词挑战</h3>';
+  html+='<div class="challenge-stat"><div class="big-num">'+charCount+'</div><div class="label">累计组词正确数<br><span style="font-size:11px;">（在「每日打卡」页参与组词游戏）</span></div></div>';
+  CONFIG.charMilestones.forEach((m,idx)=>{
+    const claimed=DATA.challenges.charMilestones.includes(idx);
+    const achieved=charCount>=m.count;
+    html+='<div class="milestone-row"><span class="ms-desc">🎯 '+m.count+'题 → '+m.label+'</span><span class="ms-prog">'+Math.min(charCount,m.count)+'/'+m.count+'</span><button class="btn '+(claimed||!achieved?'gray':'')+' ms-btn" '+(claimed||!achieved?'disabled':'')+' onclick="claimMilestone(\'char\','+idx+')">'+(claimed?'已领':'领取')+'</button></div>';
+  });
+  html+='</div>';
+  const essayCount=DATA.challenges.essayCount;
+  html+='<div class="challenge-card"><h3>✍️ 单元习作挑战</h3>';
+  html+='<div class="challenge-stat"><div class="big-num">'+essayCount+'</div><div class="label">已完成习作篇数<br><span style="font-size:11px;">（每周五完成一篇）</span></div></div>';
+  if(new Date().getDay()===5) html+='<div class="friday-hint">📝 今天是周五，记得完成单元习作哦！</div>';
+  html+='<button class="btn pink" style="margin-bottom:12px;width:auto;padding:10px 18px;font-size:14px;" onclick="addEssay()">➕ 标记完成一篇习作</button>';
+  CONFIG.essayMilestones.forEach((m,idx)=>{
+    const claimed=DATA.challenges.essayMilestones.includes(idx);
+    const achieved=essayCount>=m.count;
+    html+='<div class="milestone-row"><span class="ms-desc">🎯 '+m.count+'篇 → '+m.label+'</span><span class="ms-prog">'+Math.min(essayCount,m.count)+'/'+m.count+'</span><button class="btn '+(claimed||!achieved?'gray':'')+' ms-btn" '+(claimed||!achieved?'disabled':'')+' onclick="claimMilestone(\'essay\','+idx+')">'+(claimed?'已领':'领取')+'</button></div>';
+  });
+  html+='</div>';
+  const streak=calcStreak();
+  html+='<div class="challenge-card"><h3>🔥 连续打卡挑战</h3>';
+  html+='<div class="challenge-stat"><div class="big-num">'+streak+'</div><div class="label">连续七项全勤天数</div></div>';
+  CONFIG.streakMilestones.forEach((m,idx)=>{
+    const claimed=DATA.challenges.streakMilestones.includes(idx);
+    const achieved=streak>=m.count;
+    html+='<div class="milestone-row"><span class="ms-desc">🎯 '+m.count+'天 → '+m.label+'</span><span class="ms-prog">'+Math.min(streak,m.count)+'/'+m.count+'</span><button class="btn '+(claimed||!achieved?'gray':'')+' ms-btn" '+(claimed||!achieved?'disabled':'')+' onclick="claimMilestone(\'streak\','+idx+')">'+(claimed?'已领':'领取')+'</button></div>';
+  });
+  html+='</div>';
+  html+='<div class="card"><h3>🎁 惊喜道具</h3><div class="sub">完成挑战可获得特殊道具，点击使用</div><div class="item-grid">';
+  for(const [id,item] of Object.entries(ITEMS)){
+    const qty=DATA.farm.inventory.items[id]||0;
+    html+='<div class="item-card"><div class="ic">'+item.icon+'</div><div class="nm">'+item.name+'</div><div class="qty">×'+qty+'</div><div class="desc">'+item.desc+'</div><button '+(qty>0?'':'disabled')+' onclick="useItem(\''+id+'\')">使用</button></div>';
+  }
+  html+='</div></div>';
+  document.getElementById('challengeContent').innerHTML=html;
+}
+function renderStat(){
+  document.getElementById('stToday').textContent=calcRate(1)+'%';
+  document.getElementById('stWeek').textContent=calcRate(7)+'%';
+  document.getElementById('stStreak').textContent=calcStreak();
+  document.getElementById('stWord').textContent=getWgTotalCorrect();
+  document.getElementById('stGold').textContent=DATA.farm.inventory.gold;
+  document.getElementById('stSun').textContent=DATA.farm.inventory.sun;
+  let bars='';
+  DATA.homework.subjects.forEach(s=>{
+    let done=0;
+    for(let i=0;i<7;i++){
+      const d=new Date(); d.setDate(d.getDate()-i);
+      const ds=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+      const rec=DATA.homework.records[ds]||{};
+      if(rec[s.id]&&rec[s.id].done) done++;
+    }
+    const pct=Math.round(done/7*100);
+    bars+='<div class="bar-row"><div class="lbl"><span>'+s.icon+' '+s.name+'</span><span>'+done+'/7</span></div><div class="bar"><div style="width:'+pct+'%;background:'+s.color+';"></div></div></div>';
+  });
+  document.getElementById('subjBars').innerHTML=bars;
+  let wg='';
+  for(let i=6;i>=0;i--){
+    const d=new Date(); d.setDate(d.getDate()-i);
+    const ds=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+    const rec=DATA.homework.records[ds]||{};
+    const done=DATA.homework.subjects.filter(s=>rec[s.id]&&rec[s.id].done).length;
+    const total=DATA.homework.subjects.length;
+    const c=done===total?'#a5d6a7':done>0?'#fff59d':'#e0e0e0';
+    wg+='<div style="text-align:center;flex:1;"><div style="width:100%;aspect-ratio:1;border-radius:8px;background:'+c+';display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;margin-bottom:2px;">'+done+'/'+total+'</div><div style="font-size:10px;color:var(--text-l);">'+(d.getMonth()+1)+'/'+d.getDate()+'</div></div>';
+  }
+  document.getElementById('weekGrid').innerHTML=wg;
+  if(new Date().getDay()===0){
+    document.getElementById('weeklyReport').style.display='block';
+    const wr=calcRate(7); const gold=DATA.farm.inventory.gold; const sun=DATA.farm.inventory.sun;
+    document.getElementById('weeklyContent').innerHTML='本周打卡率：<b>'+wr+'%</b><br>累计阳光：<b>'+sun+'</b> ☀️<br>累计金币：<b>'+gold+'</b> 🪙<br>连续全勤：<b>'+calcStreak()+'天</b><br>组词正确：<b>'+getWgTotalCorrect()+'题</b><br>'+(wr>=80?'🌟 表现很棒，继续保持！':(wr>=50?'💪 再接再厉，加油！':'📚 需要更努力哦，小狗熊会来捣蛋！'));
+  }
+}
+/* ---------- 模态框 ---------- */
+function openSyncModal(){ document.getElementById('syncCodeShow').textContent=generateSyncCode(); document.getElementById('syncModal').classList.add('show'); }
+function closeModal(id){ document.getElementById(id).classList.remove('show'); }
+
+/* ============================================================
+   初始化
+   ============================================================ */
+loadData();
+migrateData();
+initWordGame();
+checkNewDay();
+updateGrowth();
+renderAll();
+
+/* 教程说明（家长可调）：
+   1. 调整小狗熊惩罚力度：修改 CONFIG.bearPerMissed / healthLossPerBear / goldStolenRatio
+   2. 修改阳光奖励数量：修改 CONFIG.rewardSunPerTask / rewardSunAllDone
+   3. 组词游戏奖励：修改 CONFIG.wordGameRewardSun / wordGameRewardSeedEvery
+   4. 组词游戏数据：修改 WORD_GAME_DATA 数组（char/py/ans/opts/grade）
+   5. 自定义农场作物样式：修改 SEEDS 对象（icon/color）和 STAGE_EMOJI 数组
+   6. 调整生长速度：修改 CONFIG.growthMinutes（分钟）
+   7. 护盾兑换条件：修改 CONFIG.shieldStreakRequired
+   8. 阳光商城商品：修改 SUNSHINE_SHOP 数组
+   9. 成就条件：修改 ACHIEVEMENTS 数组
+*/
+</script>
+</body>
+</html>
